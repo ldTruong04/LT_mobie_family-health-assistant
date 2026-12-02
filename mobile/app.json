@@ -6,6 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "owner": "ldtruong04",
     "newArchEnabled": false,
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -22,7 +23,16 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.CAMERA"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -48,7 +58,8 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "1df3dd1c-eda9-4d56-8a09-ba50447de524"
+        "owner": "ldtruong04",
+        "projectId": "caf3ecb9-193c-43c5-914c-302809830a50"
       }
     }
   }
