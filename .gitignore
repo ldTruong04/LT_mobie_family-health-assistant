@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+**/.venv/
+**/node_modules/
+package-lock.json
+
+# Environment Variables (Chứa API key & database credentials - Tuyệt đối cấm đẩy lên Git)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build Artifacts & Distribution
+dist/
+**/dist/
+dist_test/
+**/dist_test/
+web-build/
+.expo/
+*.jks
+*.p8
+*.p12
+
+# Logs & Temporary files
+*.log
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+# Tài liệu báo cáo khóa luận (giữ ở máy, không đưa lên Git)
+/N22_*.docx
+/N22_*.pdf
+
+# Python
+__pycache__/
+*.pyc

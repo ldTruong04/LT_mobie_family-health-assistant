@@ -1,0 +1,26 @@
+[
+  {
+    "id": "faq_huyet_ap_cao",
+    "category": "Huyết áp",
+    "question": "Huyết áp cao thì cần làm gì?",
+    "answer": "Ngồi nghỉ yên tĩnh, đo lại sau 5 phút, giảm muối và theo dõi triệu chứng. Nếu huyết áp từ 180/120 mmHg trở lên hoặc kèm đau ngực, khó thở, nói ngọng, liệt tay chân thì gọi 115."
+  },
+  {
+    "id": "faq_duong_huyet_cao",
+    "category": "Đường huyết",
+    "question": "Đường huyết lúc đói cao bao nhiêu thì đáng lo?",
+    "answer": "Đường huyết lúc đói 100-125 mg/dL có thể là tiền tiểu đường; từ 126 mg/dL trở lên có thể nghi ngờ đái tháo đường và cần bác sĩ chẩn đoán bằng xét nghiệm phù hợp."
+  },
+  {
+    "id": "faq_men_gan",
+    "category": "Xét nghiệm",
+    "question": "Men gan ALT tăng cao nghĩa là sao?",
+    "answer": "ALT tăng có thể liên quan viêm gan, tổn thương gan do rượu bia hoặc thuốc. Kết quả cần đối chiếu triệu chứng và xem xét AST, bilirubin cùng tiền sử bệnh; không tự ngừng thuốc khi chưa hỏi bác sĩ."
+  },
+  {
+    "id": "faq_sot",
+    "category": "Sơ cứu",
+    "question": "Sốt cao ở nhà nên xử trí thế nào?",
+    "answer": "Uống đủ nước, mặc đồ thoáng, lau mát bằng khăn ấm và dùng thuốc hạ sốt theo đúng liều ghi trên nhãn hoặc hướng dẫn bác sĩ. Sốt kéo dài, trên 39.5°C hoặc kèm khó thở, co giật cần đi khám hoặc gọi cấp cứu."
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "FamilyHealth AI",
+    "slug": "family-health-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "vn.familyhealth.assistant"
+    },
+    "android": {
+      "package": "vn.familyhealth.assistant",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-status-bar",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Cho phép FamilyHealth AI truy cập vị trí hiện tại để gửi cảnh báo SOS."
+        }
+      ],
+      "expo-audio",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cho phép FamilyHealth AI sử dụng Camera để quét mã QR gia đình và chụp tài liệu y tế."
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1df3dd1c-eda9-4d56-8a09-ba50447de524"
+      }
+    }
+  }
+}

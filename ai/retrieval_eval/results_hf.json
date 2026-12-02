@@ -1,0 +1,29 @@
+[
+  {
+    "name": "ViHealthBERT syllable (mean pooling, như embedding_service)",
+    "top1": 70.0,
+    "top3": 87.5,
+    "mrr": 0.807,
+    "msPerQuery": 108,
+    "params_M": 135,
+    "loadAndIndexSec": 55.2
+  },
+  {
+    "name": "multilingual-e5-small",
+    "top1": 87.5,
+    "top3": 97.5,
+    "mrr": 0.924,
+    "msPerQuery": 113,
+    "params_M": 118,
+    "loadAndIndexSec": 34.2
+  },
+  {
+    "name": "multilingual-e5-base",
+    "top1": 92.5,
+    "top3": 97.5,
+    "mrr": 0.951,
+    "msPerQuery": 214,
+    "params_M": 278,
+    "loadAndIndexSec": 74.8
+  }
+]

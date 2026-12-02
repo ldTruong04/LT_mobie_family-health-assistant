@@ -1,0 +1,14 @@
+node_modules
+**/node_modules
+.git
+.github
+mobile
+dist
+**/dist
+npm-debug.log
+yarn-error.log
+.DS_Store
+
+# Bản web build sẵn có font icon & ảnh nằm dưới assets/node_modules/... — vẫn phải đưa vào image
+!backend/public/mobile/assets/node_modules
+!backend/public/mobile/assets/node_modules/**

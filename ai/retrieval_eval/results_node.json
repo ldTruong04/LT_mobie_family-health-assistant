@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Từ khoá (hiện tại)",
+    "top1": 80,
+    "top3": 87.5,
+    "mrr": 0.86,
+    "msPerQuery": 1
+  },
+  {
+    "name": "Gemini Embedding (gemini-embedding-001, dim 768)",
+    "top1": 97.5,
+    "top3": 100,
+    "mrr": 0.983,
+    "msPerQuery": 45
+  }
+]

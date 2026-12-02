@@ -1,0 +1,150 @@
+[
+  {
+    "id": "med_doc_001",
+    "category": "Huyết áp",
+    "title": "Phân loại chỉ số Huyết áp theo Tiêu chuẩn Y tế (Bộ Y tế & WHO)",
+    "content": "Chỉ số Huyết áp bình thường ở người trưởng thành: Huyết áp tâm thu (Systolic) từ 90 - 120 mmHg, Huyết áp tâm trương (Diastolic) từ 60 - 80 mmHg. - Tiền tăng huyết áp (Cảnh báo Theo dõi): Huyết áp tâm thu 120-139 mmHg hoặc Tâm trương 80-89 mmHg. Nguyên nhân có thể do căng thẳng, tiêu thụ nhiều muối, ít vận động. - Tăng huyết áp Độ 1 (Nguy hiểm): Huyết áp tâm thu 140-159 mmHg hoặc Tâm trương 90-99 mmHg. Cần hạn chế thức ăn mặn, giảm chất béo bão hòa, tập thể dục 30 phút/ngày và thăm khám bác sĩ chuyên khoa tim mạch. - Tăng huyết áp Độ 2 & Cơn tăng huyết áp (Rất nguy hiểm): Huyết áp tâm thu >= 160 mmHg hoặc Tâm trương >= 100 mmHg. Cần liên hệ hỗ trợ y tế khẩn cấp SOS ngay lập tức.",
+    "ingestedAt": "2026-09-11T04:05:56.402Z"
+  },
+  {
+    "id": "med_doc_002",
+    "category": "Đường huyết",
+    "title": "Chỉ số Đường huyết (Glucose máu) lúc đói và sau ăn",
+    "content": "- Đường huyết lúc đói (Fasting Glucose - nhịn ăn ít nhất 8 tiếng): Bình thường từ 70 - 99 mg/dL (3.9 - 5.5 mmol/L). - Tiền tiểu đường: Đường huyết lúc đói từ 100 - 125 mg/dL (5.6 - 6.9 mmol/L). - Nghi ngờ Tiêu đường: Đường huyết lúc đói >= 126 mg/dL (7.0 mmol/L) hoặc Đường huyết sau ăn 2 giờ >= 200 mg/dL. Lời khuyên: Hạn chế đồ uống có đường, tinh bột chuyển hóa nhanh, tăng cường chất xơ từ rau xanh, ngũ cốc nguyên hạt.",
+    "ingestedAt": "2026-09-11T04:05:56.403Z"
+  },
+  {
+    "id": "med_doc_003",
+    "category": "Xét nghiệm",
+    "title": "Giải thích chỉ số Men gan (ALT/AST), Cholesterol và Acid Uric",
+    "content": "- Men gan ALT (GPT) & AST (GOT): Chỉ số bình thường dưới 40 U/L. Men gan tăng cao báo hiệu tình trạng viêm gan, xơ gan hoặc tổn thương gan do rượu bia, thuốc điều trị. - Cholesterol toàn phần: Bình thường dưới 200 mg/dL (< 5.2 mmol/L). LDL-Cholesterol (mỡ xấu) nên dưới 100 mg/dL. HDL-Cholesterol (mỡ tốt) nên trên 40 mg/dL. - Acid Uric (Bệnh Gút): Nam bình thường 210 - 420 umol/L, Nữ 150 - 350 umol/L. Acid Uric tăng cao gây lắng đọng tinh thể urat tại các khớp xương gây sưng đau gút cấp.",
+    "ingestedAt": "2026-09-11T04:05:56.403Z"
+  },
+  {
+    "id": "med_doc_004",
+    "category": "Sơ cứu",
+    "title": "Hướng dẫn Sơ cứu cơ bản tại nhà khi sốt cao, tăng huyết áp ngột ngạt hoặc ngộ độc",
+    "content": "- Khi bị sốt cao (> 38.5 độ C): Lau mát người bằng nước ấm tại các nách, bẹn, trán. Cho uống thuốc hạ sốt Paracetamol theo đúng liều lượng 10-15mg/kg thể trọng mỗi 4-6 giờ. Uống nhiều nước oresol để bù điện giải. - Khi tăng huyết áp đột ngột: Cho người bệnh nằm nghỉ ngơi nơi yên tĩnh, nới lỏng quần áo, uống thuốc hạ huyết áp theo đơn bác sĩ đã kê (nếu có). Theo dõi sát triệu chứng đau đầu, nôn mửa, yếu chi. Nếu triệu chứng không giảm, gọi cấp cứu ngay.",
+    "ingestedAt": "2026-09-11T04:05:56.403Z"
+  },
+  {
+    "id": "kb_htn",
+    "category": "Huyết áp",
+    "title": "Tăng huyết áp: ngưỡng chẩn đoán và theo dõi tại nhà",
+    "content": "Huyết áp bình thường dưới 120/80 mmHg. Từ 140/90 mmHg trở lên đo nhiều lần là tăng huyết áp. Từ 180/120 mmHg kèm đau ngực, khó thở, yếu liệt là cấp cứu. Đo lúc nghỉ ngơi 5 phút, ngồi tựa lưng, đo 2 lần sáng tối và ghi lại."
+  },
+  {
+    "id": "kb_hypotension",
+    "category": "Huyết áp",
+    "title": "Huyết áp thấp và hạ huyết áp tư thế",
+    "content": "Huyết áp dưới 90/60 mmHg kèm chóng mặt, choáng váng khi đứng dậy là hạ huyết áp. Người già dùng thuốc hạ áp dễ bị. Đứng dậy từ từ, uống đủ nước, báo bác sĩ để chỉnh liều thuốc."
+  },
+  {
+    "id": "kb_dm",
+    "category": "Đường huyết",
+    "title": "Đái tháo đường type 2: đường huyết và HbA1c",
+    "content": "Đường huyết lúc đói từ 7.0 mmol/L (126 mg/dL) hoặc HbA1c từ 6.5% gợi ý đái tháo đường. Mục tiêu HbA1c thường dưới 7%. Ăn giảm tinh bột, đường; vận động 150 phút mỗi tuần; uống thuốc đều."
+  },
+  {
+    "id": "kb_hypoglycemia",
+    "category": "Đường huyết",
+    "title": "Hạ đường huyết: dấu hiệu và xử trí",
+    "content": "Đường huyết dưới 3.9 mmol/L (70 mg/dL) là hạ đường huyết: run tay, vã mồ hôi, đói cồn cào, hoa mắt, lú lẫn. Xử trí: uống 15 g đường (nửa cốc nước ngọt), đo lại sau 15 phút. Nếu lơ mơ, không nuốt được thì gọi 115."
+  },
+  {
+    "id": "kb_fever_adult",
+    "category": "Sơ cứu",
+    "title": "Sốt ở người lớn: hạ sốt và khi nào đi khám",
+    "content": "Sốt từ 38°C. Dùng paracetamol 10-15 mg/kg mỗi 4-6 giờ, không quá 4 g/ngày. Uống nhiều nước, lau mát. Đi khám nếu sốt trên 39.5°C, sốt quá 3 ngày, co giật, cứng cổ, phát ban, khó thở."
+  },
+  {
+    "id": "kb_fever_child",
+    "category": "Nhi khoa",
+    "title": "Trẻ em bị sốt: liều hạ sốt và dấu hiệu nguy hiểm",
+    "content": "Trẻ sốt trên 38.5°C dùng paracetamol 10-15 mg/kg/lần cách 4-6 giờ, không dùng aspirin cho trẻ. Trẻ dưới 3 tháng sốt, co giật, li bì, bỏ bú, nôn nhiều phải đưa đi viện ngay. Theo dõi dấu hiệu sốt xuất huyết."
+  },
+  {
+    "id": "kb_liver",
+    "category": "Xét nghiệm",
+    "title": "Men gan ALT/AST tăng",
+    "content": "ALT, AST bình thường dưới 40 U/L. Tăng men gan có thể do gan nhiễm mỡ, rượu bia, viêm gan virus B/C, thuốc. Tăng trên 3 lần bình thường cần khám chuyên khoa gan. Hạn chế rượu bia, giảm cân."
+  },
+  {
+    "id": "kb_lipid",
+    "category": "Xét nghiệm",
+    "title": "Mỡ máu cao: Cholesterol, LDL, Triglyceride",
+    "content": "LDL-cholesterol nên dưới 3.4 mmol/L (dưới 1.8 nếu có bệnh tim mạch). Triglyceride dưới 1.7 mmol/L. HDL trên 1.0. Mỡ máu cao làm xơ vữa động mạch, tăng nguy cơ đột quỵ, nhồi máu cơ tim. Thuốc nhóm statin uống buổi tối."
+  },
+  {
+    "id": "kb_gout",
+    "category": "Xét nghiệm",
+    "title": "Acid uric cao và bệnh gout",
+    "content": "Acid uric máu trên 420 µmol/L ở nam là tăng. Gout gây sưng nóng đỏ đau khớp ngón chân cái, thường về đêm sau ăn nhậu. Kiêng nội tạng, hải sản, bia rượu; uống nhiều nước; thuốc hạ acid uric như allopurinol, febuxostat."
+  },
+  {
+    "id": "kb_kidney",
+    "category": "Xét nghiệm",
+    "title": "Chức năng thận: Creatinin, Ure, eGFR",
+    "content": "Creatinin máu tăng, eGFR dưới 60 ml/phút kéo dài trên 3 tháng là bệnh thận mạn. Nguyên nhân thường gặp: tiểu đường, tăng huyết áp. Tránh tự dùng thuốc giảm đau NSAID, uống đủ nước, khám định kỳ."
+  },
+  {
+    "id": "kb_anemia",
+    "category": "Xét nghiệm",
+    "title": "Thiếu máu thiếu sắt",
+    "content": "Hemoglobin dưới 120 g/L ở nữ, dưới 130 g/L ở nam là thiếu máu. Dấu hiệu: mệt, da xanh, hoa mắt, tim đập nhanh. Ferritin thấp gợi ý thiếu sắt. Bổ sung sắt uống xa bữa ăn, kèm vitamin C, tránh uống cùng trà, sữa."
+  },
+  {
+    "id": "kb_asthma",
+    "category": "Hô hấp",
+    "title": "Hen phế quản: thuốc cắt cơn và dự phòng",
+    "content": "Hen gây khò khè, khó thở, nặng ngực, ho về đêm. Thuốc cắt cơn: salbutamol (Ventolin) xịt khi khó thở. Thuốc dự phòng: corticoid dạng hít (Seretide) dùng hằng ngày, súc miệng sau xịt. Cơn nặng nói không thành câu, SpO2 dưới 92% cần cấp cứu."
+  },
+  {
+    "id": "kb_spo2",
+    "category": "Hô hấp",
+    "title": "Chỉ số SpO2 và thiếu oxy máu",
+    "content": "SpO2 bình thường 95-100%. Từ 92-94% cần theo dõi sát, dưới 92% là thiếu oxy cần đi viện, đặc biệt kèm thở nhanh, tím môi. Đo khi ngồi yên, tay ấm, không sơn móng."
+  },
+  {
+    "id": "kb_gerd",
+    "category": "Tiêu hóa",
+    "title": "Viêm dạ dày và trào ngược dạ dày thực quản",
+    "content": "Triệu chứng: đau thượng vị, ợ chua, nóng rát sau xương ức, đầy bụng. Ăn đúng giờ, tránh cay, cà phê, rượu, không nằm ngay sau ăn. Thuốc ức chế bơm proton (esomeprazole, omeprazole) uống trước ăn sáng 30 phút."
+  },
+  {
+    "id": "kb_rhinitis",
+    "category": "Hô hấp",
+    "title": "Viêm mũi dị ứng",
+    "content": "Hắt hơi liên tục, chảy nước mũi trong, nghẹt mũi, ngứa mũi khi thay đổi thời tiết, bụi, lông thú. Rửa mũi nước muối sinh lý, xịt corticoid mũi (fluticasone), thuốc kháng histamin như loratadin. Tránh tác nhân dị ứng."
+  },
+  {
+    "id": "kb_osteoporosis",
+    "category": "Cơ xương khớp",
+    "title": "Loãng xương ở người cao tuổi",
+    "content": "Loãng xương khi T-score từ -2.5 trở xuống, hay gặp ở phụ nữ sau mãn kinh. Dễ gãy xương cổ xương đùi, cột sống khi té ngã. Bổ sung canxi, vitamin D, tập chịu lực nhẹ, phòng té ngã trong nhà."
+  },
+  {
+    "id": "kb_flu_vaccine",
+    "category": "Tiêm chủng",
+    "title": "Tiêm vắc-xin cúm mùa",
+    "content": "Nên tiêm vắc-xin cúm mỗi năm một lần, đặc biệt người trên 65 tuổi, trẻ nhỏ, phụ nữ mang thai, người có bệnh mạn tính. Trẻ dưới 9 tuổi tiêm lần đầu cần 2 mũi cách nhau 4 tuần. Có thể sốt nhẹ, đau chỗ tiêm 1-2 ngày."
+  },
+  {
+    "id": "kb_hepb_vaccine",
+    "category": "Tiêm chủng",
+    "title": "Vắc-xin viêm gan B: lịch 3 mũi",
+    "content": "Lịch tiêm viêm gan B: mũi 1, mũi 2 sau 1 tháng, mũi 3 sau 6 tháng tính từ mũi 1 (khoảng cách tối thiểu giữa mũi 1 và 2 là 4 tuần, mũi 2 và 3 là 8 tuần). Trẻ sơ sinh tiêm trong 24 giờ đầu. Xét nghiệm anti-HBs để biết đã có kháng thể."
+  },
+  {
+    "id": "kb_nsaid_interaction",
+    "category": "Thuốc",
+    "title": "Tương tác thuốc: Aspirin với Ibuprofen và thuốc chống đông",
+    "content": "Dùng chung aspirin với ibuprofen hoặc các thuốc giảm đau NSAID làm tăng nguy cơ xuất huyết tiêu hóa và giảm tác dụng bảo vệ tim của aspirin. Không tự ý phối hợp với warfarin. Nếu cần giảm đau, ưu tiên paracetamol và hỏi bác sĩ."
+  },
+  {
+    "id": "kb_antibiotic",
+    "category": "Thuốc",
+    "title": "Dùng kháng sinh đúng cách",
+    "content": "Kháng sinh chỉ có tác dụng với vi khuẩn, không chữa cảm cúm do virus. Uống đủ liều, đủ ngày theo đơn kể cả khi đã đỡ, không tự ngưng hay dùng lại đơn cũ. Người dị ứng penicillin cần báo bác sĩ trước khi dùng amoxicillin, Augmentin."
+  }
+]

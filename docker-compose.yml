@@ -1,0 +1,57 @@
+# Chạy toàn bộ hệ thống trên máy: backend (kèm bản web), PostgreSQL và dịch vụ embedding tự host.
+# Bản triển khai thật trên Railway chỉ dùng Dockerfile ở thư mục gốc.
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5001:5001"
+    environment:
+      - PORT=5001
+      # Embedding tự host (chạy offline). Không đặt biến này thì backend dùng Gemini Embedding — chính xác hơn,
+      # xem ai/retrieval_eval/README.md
+      - EMBEDDING_SERVICE_URL=http://embedding:8001
+      - "EMBEDDING_QUERY_PREFIX=query: "
+      - "EMBEDDING_DOC_PREFIX=passage: "
+      - RAG_SEMANTIC_THRESHOLD=0.82
+      - FAQ_SIMILARITY_THRESHOLD=0.86
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_USER=postgres
+      - DB_PASSWORD=familyhealthsecret
+      - DB_NAME=family_health_db
+      - JWT_SECRET=family_health_secret_key_2026_jwt
+    depends_on:
+      - postgres
+      - embedding
+    restart: always
+
+  embedding:
+    build:
+      context: ./ai/embedding_service
+      dockerfile: Dockerfile
+    ports:
+      - "8001:8001"
+    environment:
+      # multilingual-e5-base: model sentence-embedding cho truy xuất (92,5% top-1 trên bộ đánh giá),
+      # ViHealthBERT mean pooling chỉ đạt 70% — thấp hơn cả tìm theo từ khoá (80%)
+      - VIHEALTHBERT_MODEL=intfloat/multilingual-e5-base
+      - VIHEALTHBERT_MAX_LENGTH=256
+    restart: always
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: family_health_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: familyhealthsecret
+      POSTGRES_DB: family_health_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: always
+
+volumes:
+  pgdata:
